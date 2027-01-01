@@ -1,0 +1,2 @@
+model,precision,recall,f1,pr_auc,roc_auc,validation_rows,alerts,alert_rate,true_negatives,false_positives,false_negatives,true_positives,contamination,anomaly_threshold
+Isolation Forest,0.20682102628285357,0.42977893368010406,0.2792564427545416,0.14543593681532394,0.8708205710470884,259335,3196,0.012323828253031794,255262,2535,877,661,0.01,0.5284507057854652
